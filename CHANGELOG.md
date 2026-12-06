@@ -7,7 +7,6 @@
 ### Added
 
 ### Changed
-- Upgrading IntelliJ from 2026.3 to 2026.3.0.1
 
 ### Deprecated
 
@@ -16,6 +15,12 @@
 ### Fixed
 
 ### Security
+
+## [4.2.1] - 2026-12-06
+
+### Changed
+
+- Upgrading IntelliJ from 2026.3 to 2026.3.0.1
 
 ## [4.2.0] - 2026-11-08
 
@@ -523,7 +528,8 @@
 
 - Initial release.
 
-[Unreleased]: https://github.com/ChrisCarini/iris-jetbrains-plugin/compare/v4.2.0...HEAD
+[Unreleased]: https://github.com/ChrisCarini/iris-jetbrains-plugin/compare/v4.2.1...HEAD
+[4.2.1]: https://github.com/ChrisCarini/iris-jetbrains-plugin/compare/v4.2.0...v4.2.1
 [4.2.0]: https://github.com/ChrisCarini/iris-jetbrains-plugin/compare/v4.1.5...v4.2.0
 [4.1.5]: https://github.com/ChrisCarini/iris-jetbrains-plugin/compare/v4.1.4...v4.1.5
 [4.1.4]: https://github.com/ChrisCarini/iris-jetbrains-plugin/compare/v4.1.3...v4.1.4
